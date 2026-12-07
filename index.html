@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#04141b" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta
+      name="description"
+      content="ABYSS Phase 2.5 — a seamless 2 km × 2 km underwater world: coral gardens, kelp forest, a shipwreck, the Blue Wall drop-off and the abyss. GPU schooling, near-field ecosystem, WebGPU with WebGL 2 fallback."
+    />
+    <title>ABYSS — The Open Ocean</title>
+    <script type="module" crossorigin src="/sim-abyss-web/assets/index-DWKrcuNW.js"></script>
+    <link rel="stylesheet" crossorigin href="/sim-abyss-web/assets/index-5PvXDHrv.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="viewport"></div>
+
+      <header id="brand" class="brand">
+        <div class="brand-title">ABYSS</div>
+        <div class="brand-meta">
+          <span class="brand-rule"></span>
+          <span>PHASE 2.5 / THE OPEN OCEAN</span>
+        </div>
+      </header>
+
+      <div id="telemetry" class="telemetry panel"></div>
+
+      <div id="controls" class="controls">
+        <div class="control-group" id="population-group"></div>
+        <div class="control-group" id="quality-group"></div>
+        <button id="audio-button" class="ghost-button audio-button" type="button" title="Toggle procedural underwater audio">
+          AUDIO OFF
+        </button>
+        <button id="benchmark-button" class="action-button" type="button">
+          <span class="action-icon">◈</span> Run benchmark
+        </button>
+        <button id="showcase-button" class="ghost-button" type="button" title="Open the fish wildlife lab (F)">
+          FISH LAB
+        </button>
+        <button id="eco-button" class="ghost-button" type="button" title="Living ecosystem and predator encounter (O)">
+          ECOLOGY
+        </button>
+        <button id="system-button" class="ghost-button" type="button" title="System information">
+          SYS
+        </button>
+      </div>
+
+      <div id="help" class="help panel">
+        <span class="help-lock">CLICK TO DIVE</span>
+        <span class="help-sep">/</span>
+        <span>WASD swim</span>
+        <span>E · Space ascend</span>
+        <span>Q · Ctrl descend</span>
+        <span>Shift sprint</span>
+        <span>N survey chart</span>
+        <span>C coordinates</span>
+        <span>R sonar</span>
+        <span>P predator encounter</span>
+        <span>D ecology overlay</span>
+        <span>M audio</span>
+        <span>Mouse look</span>
+        <span>Esc release</span>
+      </div>
+
+      <div id="crosshair" class="crosshair" aria-hidden="true"></div>
+
+      <div id="system-panel" class="system-panel panel hidden"></div>
+      <div id="benchmark-panel" class="benchmark-panel panel hidden"></div>
+      <div id="toast" class="toast" role="status"></div>
+
+      <div id="loading" class="loading">
+        <div class="loading-inner">
+          <div class="loading-kicker">ABYSSAL RESEARCH DIVE 01</div>
+          <div class="loading-brand">ABYSS</div>
+          <div class="loading-sub">THE OPEN OCEAN · PHASE 2.5</div>
+          <div class="loading-progress"><span></span></div>
+          <div id="loading-status" class="loading-status">Initializing</div>
+          <div id="loading-detail" class="loading-detail">Probing rendering backends…</div>
+        </div>
+        <div class="loading-corner loading-corner--tl"></div>
+        <div class="loading-corner loading-corner--br"></div>
+      </div>
+
+      <div id="fatal" class="fatal hidden"></div>
+    </div>
+  </body>
+</html>
