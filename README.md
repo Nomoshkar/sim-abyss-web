@@ -34,7 +34,7 @@ tools, reports and validation captures stay in the private project repository.
 
 GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
-The source and complete Phase 2.6 audit, implementation, performance and
+The source and complete Phase 2.8 audit, implementation, performance and
 verification reports are maintained in the main ABYSS project.
 
 ## Asset credits
