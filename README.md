@@ -2,7 +2,8 @@
 
 Public, deployable build of **ABYSS**, a seamless 2 km × 2 km, 200 m-deep
 underwater dive with a GPU school of up to 100,000 fish, hero fish, a
-predator/prey ecosystem and a streaming reef world.
+predator/prey ecosystem and a streaming reef world. Includes the guided
+**First Expedition** dive (Phase 3.0) and the Phase 3.1 reef detail pass.
 
 **Play:** <https://nomoshkar.github.io/sim-abyss-web/>
 
@@ -26,7 +27,7 @@ tools, reports and validation captures stay in the private project repository.
 | `R` | Fire a sonar pulse |
 | `N` | Toggle the survey chart |
 | `C` | Toggle world coordinates |
-| `D` | Toggle the ecology debug overlay |
+| `V` | Toggle the ecology debug overlay |
 | `K` | Toggle body-collision volumes and predicted paths |
 | `Esc` | Leave the encounter/lab or release the mouse |
 
@@ -35,7 +36,8 @@ tools, reports and validation captures stay in the private project repository.
 GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
 The source and complete Phase 2.8 audit, implementation, performance and
-verification reports are maintained in the main ABYSS project.
+verification reports are maintained in the main ABYSS project. This export
+tracks Phase 3.1 (reef detail pass, multi-seed heroes, First Expedition).
 
 ## Asset credits
 
