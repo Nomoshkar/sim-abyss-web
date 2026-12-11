@@ -2,10 +2,10 @@
 
 Public, deployable build of **ABYSS**, a seamless 2 km × 2 km, 200 m-deep
 underwater dive with a GPU school of up to 100,000 fish, hero fish, a
-predator/prey ecosystem and a streaming reef world. Includes the guided
-**First Expedition** dive (Phase 3.0), the Phase 3.1 reef detail pass, and
-Phase 3.2/3.3 player settings (keyboard look, reduced motion, dive menu)
-with audio event cues.
+predator/prey ecosystem and a streaming reef world. **Version 1.1.0**:
+guided **First Expedition** dive, reef detail pass, player settings
+(keyboard look, reduced motion, gamepad + touch controls), audio event
+cues, and the Phase 4 hardening sweep (154 audit findings).
 
 **Play:** <https://nomoshkar.github.io/sim-abyss-web/>
 
@@ -31,7 +31,7 @@ tools, reports and validation captures stay in the private project repository.
 | `C` | Toggle world coordinates |
 | `V` | Toggle the ecology debug overlay |
 | `K` | Toggle body-collision volumes and predicted paths |
-| `SYS` (bottom bar) | Dive settings (sensitivity, keyboard look, reduced motion, volume) |
+| `SYS` (bottom bar) | Dive settings (sensitivity, keyboard look, reduced motion, volume, gamepad/touch) |
 | `Esc` | Leave the encounter/lab/chart, or release the mouse (dive menu) |
 
 ## Deployment
@@ -40,8 +40,7 @@ GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
 The source and complete Phase 2.8 audit, implementation, performance and
 verification reports are maintained in the main ABYSS project. This export
-tracks Phase 3.3 (reef detail pass, multi-seed heroes, First Expedition,
-player settings + audio cues).
+tracks ABYSS 1.1.0 (Phases 3.0–3.4 + Phase 4 hardening sweep).
 
 ## Asset credits
 
