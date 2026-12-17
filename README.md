@@ -2,10 +2,13 @@
 
 Public, deployable build of **ABYSS**, a seamless 2 km × 2 km, 200 m-deep
 underwater dive with a GPU school of up to 100,000 fish, hero fish, a
-predator/prey ecosystem and a streaming reef world. **Version 1.1.0**:
-guided **First Expedition** dive, reef detail pass, player settings
-(keyboard look, reduced motion, gamepad + touch controls), audio event
-cues, and the Phase 4 hardening sweep (154 audit findings).
+predator/prey ecosystem and a streaming reef world. **Version 1.3.0**:
+tropical-reef photorealism and technical-showcase pass on top of 1.2's visible
+scuba diver, first/third-person cameras, pilotable mini-submersible and oxygen
+loop — world-space fish shading with caustics and iridescence, a redesigned
+caustic web, lens-system photo mode, visible sonar shockwave, volumetric torch
+and floodlight beams, thruster wake bubbles, and a performance pass (120 FPS at
+5K–30K, 111 at 50K, 70 at 100K on WebGPU; 119–120 draw calls).
 
 **Play:** <https://nomoshkar.github.io/sim-abyss-web/>
 
@@ -23,24 +26,34 @@ tools, reports and validation captures stay in the private project repository.
 | `Shift` | Sprint |
 | Mouse | Look |
 | `M` | Toggle procedural underwater audio |
+| `G` | Save a PNG screenshot |
+| `H` | Photo mode (`[` `]` lens, `-` `=` exposure, `;` `'` focus, `G` save, `H` exit) |
+| `L` | Dive torch: auto → on → off (outside the Wildlife Lab) |
+| `Y` / middle mouse | Toggle first-person / third-person diver camera |
+| `B` | Drop a bookmark |
+| `J` / `T` | Dive journal, bookmarks, fast travel, export |
+| `U` | Guided tour |
+| `X` | Ghost mode |
+| `E` (near sub) | Board / exit the mini-submersible |
 | `F` | Open/close the Wildlife Lab |
 | `O` | Open/close the ecology observatory |
 | `P` | Start/leave the Predator Encounter |
-| `R` | Fire a sonar pulse |
+| `R` | Fire a sonar pulse (with visible shockwave) |
 | `N` | Toggle the survey chart |
 | `C` | Toggle world coordinates |
 | `V` | Toggle the ecology debug overlay |
 | `K` | Toggle body-collision volumes and predicted paths |
-| `SYS` (bottom bar) | Dive settings (sensitivity, keyboard look, reduced motion, volume, gamepad/touch) |
-| `Esc` | Leave the encounter/lab/chart, or release the mouse (dive menu) |
+| `Wheel` / `,` `.` | Zoom / manual roll |
+| `SYS` (bottom bar) | Dive settings (sensitivity, invert-X/Y, FOV, fog, frame cap, render scale, particle density, time scale, depth alarm, captions/narration, high-contrast HUD, telemetry/compass, breath bubbles, auto-quality, smooth look, mute, camera mode, oxygen supply) |
+| `Esc` | Leave the encounter/lab/chart/benchmark, or release the mouse (dive menu) |
 
 ## Deployment
 
 GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
-The source and complete Phase 2.8 audit, implementation, performance and
-verification reports are maintained in the main ABYSS project. This export
-tracks ABYSS 1.1.0 (Phases 3.0–3.4 + Phase 4 hardening sweep).
+The source and complete Phase 2.8–Phase 5 reports are maintained in the main
+ABYSS project. This export tracks ABYSS 1.3.0 (Phase 5 photorealism/showcase
+pass on top of 1.2's diver, submersible and oxygen loop).
 
 ## Asset credits
 
