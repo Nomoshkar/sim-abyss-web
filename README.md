@@ -53,7 +53,9 @@ GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
 The source and complete Phase 2.8–Phase 5 reports are maintained in the main
 ABYSS project. This export tracks ABYSS 1.3.0 (Phase 5 photorealism/showcase
-pass on top of 1.2's diver, submersible and oxygen loop).
+pass on top of 1.2's diver, submersible and oxygen loop). The current build
+also includes the asset/architecture extraction refactor (gameplay and art
+unchanged), validated on WebGPU and WebGL 2.
 
 ## Asset credits
 
