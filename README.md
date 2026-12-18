@@ -55,7 +55,9 @@ The source and complete Phase 2.8–Phase 5 reports are maintained in the main
 ABYSS project. This export tracks ABYSS 1.3.0 (Phase 5 photorealism/showcase
 pass on top of 1.2's diver, submersible and oxygen loop). The current build
 also includes the asset/architecture extraction refactor (gameplay and art
-unchanged), validated on WebGPU and WebGL 2.
+unchanged) and the first-person camera cleanup (the avatar body is fully
+hidden in first person — no floating hands/fins in front of the lens — while
+third person keeps the full diver), validated on WebGPU and WebGL 2.
 
 ## Asset credits
 
