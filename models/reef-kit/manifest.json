@@ -1,0 +1,178 @@
+[
+  {
+    "id": "coral_branch",
+    "file": "coral_branch.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 9592,
+    "height": 1.635,
+    "radius": 0.988,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_bushy",
+    "file": "coral_bushy.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 9400,
+    "height": 1.468,
+    "radius": 1.365,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_table",
+    "file": "coral_table.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 8920,
+    "height": 1.291,
+    "radius": 1.325,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_plate",
+    "file": "coral_plate.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 10324,
+    "height": 1.189,
+    "radius": 1.295,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_fan",
+    "file": "coral_fan.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 11348,
+    "height": 2.033,
+    "radius": 1.174,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_brain",
+    "file": "coral_brain.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 8000,
+    "height": 0.913,
+    "radius": 1.313,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "sponge_barrel",
+    "file": "sponge_barrel.glb",
+    "lod": 0,
+    "category": "coral-sponge",
+    "tris": 9032,
+    "height": 1.17,
+    "radius": 1.149,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "coral_encrust",
+    "file": "coral_encrust.glb",
+    "lod": 0,
+    "category": "coral",
+    "tris": 8960,
+    "height": 0.565,
+    "radius": 1.347,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "rock_boulder",
+    "file": "rock_boulder.glb",
+    "lod": 0,
+    "category": "rock",
+    "tris": 6400,
+    "height": 1.615,
+    "radius": 1.867,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "rock_slab",
+    "file": "rock_slab.glb",
+    "lod": 0,
+    "category": "rock",
+    "tris": 5760,
+    "height": 0.846,
+    "radius": 1.53,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "rock_bommie",
+    "file": "rock_bommie.glb",
+    "lod": 0,
+    "category": "rock",
+    "tris": 6080,
+    "height": 0.974,
+    "radius": 1.358,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "sponge_vase",
+    "file": "sponge_vase.glb",
+    "lod": 0,
+    "category": "sponge",
+    "tris": 3856,
+    "height": 0.87,
+    "radius": 0.976,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "soft_anemone",
+    "file": "soft_anemone.glb",
+    "lod": 0,
+    "category": "soft",
+    "tris": 3360,
+    "height": 0.72,
+    "radius": 0.96,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "gorgonian_whip",
+    "file": "gorgonian_whip.glb",
+    "lod": 0,
+    "category": "soft",
+    "tris": 2612,
+    "height": 2.349,
+    "radius": 0.853,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "kelp_tall",
+    "file": "kelp_tall.glb",
+    "lod": 0,
+    "category": "kelp",
+    "tris": 1802,
+    "height": 2.598,
+    "radius": 0.978,
+    "vertexColors": true,
+    "atlas": null
+  },
+  {
+    "id": "kelp_bushy",
+    "file": "kelp_bushy.glb",
+    "lod": 0,
+    "category": "kelp",
+    "tris": 1731,
+    "height": 1.38,
+    "radius": 0.889,
+    "vertexColors": true,
+    "atlas": null
+  }
+]
