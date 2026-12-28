@@ -6,12 +6,14 @@ predator/prey ecosystem and a streaming reef world. **Version 1.3.0**:
 tropical-reef photorealism and technical-showcase pass on top of 1.2's visible
 scuba diver, first/third-person cameras, pilotable mini-submersible and oxygen
 loop — now including the **"A living reef at the edge of the deep" quality
-overhaul**: a unified spectral lighting/absorption model, muted reef palette,
-smaller naturalistic fish with accumulated swim phase, connected Coral
-Gardens limestone outcrops, wall strata and gardens, a grounded wreck, softer
-light shafts and a compact telemetry HUD. Performance: 120 FPS at 5K–50K and
-80 FPS at 100K on WebGPU; 120 FPS at 5K–15K on WebGL 2 (20K cap); 124–126 draw
-calls.
+overhaul** and the **Sunlit Coral Kingdoms foundation**: luminous turquoise
+water, richer natural reef pigments, a single physically grounded underwater
+light integral, corrected surface-material contracts, welded smooth limestone
+outcrops, denser Coral Gardens and Blue Wall colonies, a grounded wreck, softer
+light shafts and a compact telemetry HUD. Fixed quality switching so Ultra and
+other tiers rebuild the streamed ocean floor. Performance: 120 FPS at
+5K–50K and 78 FPS at 100K on WebGPU; 120/118 FPS at 5K/15K on WebGL 2 (20K
+cap); 127–128 draw calls.
 
 **Play:** <https://nomoshkar.github.io/sim-abyss-web/>
 
@@ -55,13 +57,13 @@ tools, reports and validation captures stay in the private project repository.
 GitHub Pages serves this repository from `main` / root. The Vite build uses
 relative asset URLs, so the same output works on a project path and offline.
 The source and complete Phase 2.8–Phase 5 reports plus the quality-overhaul
-evidence ledger (`reports/quality/overhaul-2026-12-28.md`) are maintained in
-the main ABYSS project. This export tracks ABYSS 1.3.0 with the quality
-overhaul, asset/architecture extraction refactor, first-person camera cleanup
-and rebuilt production bundle, validated on WebGPU and WebGL 2 (typecheck,
-unit tests, Phase 5 checks, Phase 2.8 93/93, traversal memory, wildlife 9/9,
-clearance, expedition, settings, accessibility, 14-scene captures and full
-benchmarks).
+and Sunlit Coral Kingdoms evidence ledgers (`reports/quality/`) are maintained
+in the main ABYSS project. This export tracks ABYSS 1.3.0 with the quality
+overhaul, Sunlit Coral Kingdoms P0/P1 foundation, asset/architecture
+extraction refactor, first-person camera cleanup and rebuilt production
+bundle, validated on WebGPU and WebGL 2 (typecheck, unit tests, Phase 5
+checks, Phase 2.8 93/93, traversal memory, quality-switch regression,
+clearance, 14-scene captures and full benchmarks).
 
 ## Asset credits
 
