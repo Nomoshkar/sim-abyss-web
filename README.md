@@ -10,7 +10,9 @@ overhaul** and the **Sunlit Coral Kingdoms foundation**: luminous turquoise
 water, richer natural reef pigments, a single physically grounded underwater
 light integral, corrected surface-material contracts, welded smooth limestone
 outcrops, denser Coral Gardens and Blue Wall colonies, a 16-prototype
-headless-Blender reef kit instanced into pooled hero batches, a grounded wreck,
+headless-Blender reef kit (48 GLBs across LOD0/1/2) instanced into pooled
+hero batches with dynamic projected-pixel LOD, upgraded fusilier/trevally
+anatomy and pigmentation, a grounded wreck,
 softer light shafts and a compact telemetry HUD. Fixed quality switching so Ultra and
 other tiers rebuild the streamed ocean floor. Performance: 120 FPS at
 5K–50K and 78 FPS at 100K on WebGPU; 120/118 FPS at 5K/15K on WebGL 2 (20K
